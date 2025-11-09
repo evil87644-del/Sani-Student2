@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل چهارضلعی ریاضی هشتم</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Vazirmatn", sans-serif;
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ffff;
+      text-shadow: 0 0 15px #00ffff;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+      line-height: 2;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: rgba(0, 0, 0, 0.3);
+      color: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      border: 1px solid #00ffff;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: rgba(0, 255, 255, 0.2);
+      color: #00ffff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 14px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header>📘 فصل چهارضلعی ریاضی هشتم</header>
+
+  <div class="content">
+    <h2>🟩 متوازی‌الاضلاع</h2>
+    <p>▪ اضلاع مقابل موازی و برابرند.<br>
+    ▪ زاویه‌های مقابل برابرند.<br>
+    ▪ قطرها نصف همدیگر را قطع می‌کنند.<br>
+    ▪ زاویه‌های مجاور مکمل ۱۸۰ درجه‌اند.</p>
+
+    <h2>🟦 مستطیل</h2>
+    <p>▪ نوعی متوازی‌الاضلاع است.<br>
+    ▪ همه زاویه‌ها قائم (۹۰°).<br>
+    ▪ اضلاع مقابل موازی و برابر.<br>
+    ▪ قطرها برابر و منصف یکدیگرند.</p>
+
+    <h2>🟨 لوزی</h2>
+    <p>▪ چهار ضلع برابر دارد.<br>
+    ▪ اضلاع مقابل موازی‌اند.<br>
+    ▪ قطرها عمود و منصف هم‌اند.<br>
+    ▪ زاویه‌های مقابل برابرند.</p>
+
+    <h2>🟥 مربع</h2>
+    <p>▪ چهار ضلع برابر و چهار زاویه قائم دارد.<br>
+    ▪ قطرها برابر، عمود و منصف همدیگرند.<br>
+    ▪ هم لوزی است و هم مستطیل.</p>
+
+    <h2>🟧 ذوزنقه</h2>
+    <p>▪ فقط یک جفت ضلع موازی دارد (قاعده‌ها).<br>
+    ▪ بازوها معمولاً نابرابرند.<br>
+    ▪ مجموع زاویه‌های هر بازو ۱۸۰ درجه است.</p>
+
+    <h3>🔹 ذوزنقه متساوی‌الساقین:</h3>
+    <p>▪ بازوها برابر، زاویه‌های پایه برابر و قطرها برابرند.</p>
+
+    <h3>🔹 ذوزنقه قائم‌الزاویه:</h3>
+    <p>▪ یک بازو بر دو قاعده عمود است، دو زاویه قائم دارد.</p>
+
+    <h2>🟪 بادبادک</h2>
+    <p>▪ دو جفت ضلع مجاور برابر دارد.<br>
+    ▪ قطرها بر هم عمودند و یکی دیگری را نصف می‌کند.<br>
+    ▪ زاویه‌های بین ضلع‌های نابرابر برابرند.</p>
+
+    <h2>📊 جدول مقایسه‌ای ویژگی چهارضلعی‌ها</h2>
+    <table>
+      <tr>
+        <th>چهارضلعی</th>
+        <th>تعداد اضلاع برابر</th>
+        <th>تعداد زاویه قائم</th>
+        <th>قطرها برابر؟</th>
+        <th>قطرها عمود؟</th>
+        <th>ضلع‌های موازی</th>
+      </tr>
+      <tr><td>متوازی‌الاضلاع</td><td>۲ جفت برابر</td><td>۰</td><td>❌</td><td>❌</td><td>۲ جفت</td></tr>
+      <tr><td>مستطیل</td><td>۲ جفت برابر</td><td>۴</td><td>✅</td><td>❌</td><td>۲ جفت</td></tr>
+      <tr><td>لوزی</td><td>۴ تا برابر</td><td>۰</td><td>❌</td><td>✅</td><td>۲ جفت</td></tr>
+      <tr><td>مربع</td><td>۴ تا برابر</td><td>۴</td><td>✅</td><td>✅</td><td>۲ جفت</td></tr>
+      <tr><td>ذوزنقه</td><td>نابرابر</td><td>۰ یا ۲</td><td>❌</td><td>❌</td><td>۱ جفت</td></tr>
+      <tr><td>بادبادک</td><td>۲ جفت مجاور برابر</td><td>۰</td><td>❌</td><td>✅</td><td>۰</td></tr>
+    </table>
+  </div>
+
+  <footer>طراحی توسط امیرحسام نصراله‌زاده و مهدی نصراله‌زاده</footer>
+
+  <script>
+    const canvas = document.getElementById("particles");
+    const ctx = canvas.getContext("2d");
+    let particlesArray;
+
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 2 + 1;
+        this.speedX = Math.random() * 1 - 0.5;
+        this.speedY = Math.random() * 1 - 0.5;
+      }
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+
+        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+      }
+      draw() {
+        ctx.fillStyle = "#00ffff";
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function init() {
+      particlesArray = [];
+      let num = (canvas.width * canvas.height) / 15000;
+      for (let i = 0; i < num; i++) particlesArray.push(new Particle());
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particlesArray.forEach(p => { p.update(); p.draw(); });
+      requestAnimationFrame(animate);
+    }
+
+    init();
+    animate();
+
+    window.addEventListener("resize", () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      init();
+    });
+  </script>
+</body>
+</html>
